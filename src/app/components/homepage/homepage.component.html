@@ -1,5 +1,29 @@
-<h3>Flat Details</h3>
-<div>
-  <button type="button">Add Flat</button>
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+  <!-- Header -->
+  <div
+    class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-6"
+  >
+    <h3 class="text-xl sm:text-2xl font-semibold text-gray-800">
+      Flat Details
+    </h3>
+
+    <button
+      type="button"
+      class="w-full sm:w-auto px-5 py-2.5 rounded-lg bg-blue-600 text-white text-sm font-medium hover:bg-blue-700 active:bg-blue-800 transition duration-200 shadow"
+    >
+      + Add Flat
+    </button>
+  </div>
+
+  <!-- Flats List -->
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+    <div
+      *ngFor="let d of data"
+      class="bg-white rounded-xl border border-gray-200 p-4 shadow-sm hover:shadow-md transition duration-200"
+    >
+      <p class="text-gray-700 text-sm">
+        {{ d }}
+      </p>
+    </div>
+  </div>
 </div>
-<div *ngFor="let d of data">{{ d }}</div>
